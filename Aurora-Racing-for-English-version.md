@@ -23,7 +23,7 @@ Offer enough learning material,technical manual, detailed examples. Hand in hand
 
 # Required Best Buy Links
 * [Buy on Amazon](https://www.amazon.com/dp/B07DDG2YQQ) </br>  
-* [Buy on Aliexpress](https://www.aliexpress.com/store/product/Keywish-Smart-Remote-Control-Car-Kit-High-Speed-Racing- Car-Robot-Building-Assembly-Kit-For-Arduino/3269016_32885519995.html?spm=2114.12010615.8148356.3.5db35830i611z2) </br>  
+* [Buy on Aliexpress]( https://www.aliexpress.com/store/product/Racing-Car-for-Arduino-UNO-R3-Smart-Cars-Super-Starter-Kit-G-Sensor-Infrared-APP-RC/3269016_32920002837.html) </br>  
 
 # # Video Links
 * [Component introduction](https://www.youtube.com/watch?v=y4f7S6RWRJ0) </br>
