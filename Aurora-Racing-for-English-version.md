@@ -33,5 +33,5 @@ Offer enough learning material,technical manual, detailed examples. Hand in hand
 ![](https://github.com/keywish/Aurora-Racing/blob/master/Aurora_Racing_DM.jpg)
 * The latest information download address: https://github.com/keywish/Aurora-Racing
 # Please Contact Us
-* Technical support email:abbott@emakefun.com  
+* Technical support email:abbott@keywish-robot.com    
 * Sales email: cici@keywish-robot.com  
