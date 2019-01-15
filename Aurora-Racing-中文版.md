@@ -1,8 +1,6 @@
 ###  Aurora-racing
 ![](https://github.com/keywish/Aurora-Racing/blob/master/Aurora-Racing.png)
 
-###  元器件列表
-![](https://github.com/keywish/Aurora-Racing/blob/master/Component%20list.jpg) 
 
 ###  产品介绍
 极光赛车，作为一款4轮多功能智能赛车，我们选择Arduino uno r3作为控制板。它不同于其他四轮arduino汽车，它是一个后轮驱动和前轮转向。它与专业的遥控赛车有着相同的原理，方向可以由方向盘驱动的两根拉杆控制，后轮结构为整体铝制车身;我们采用全金属齿轮马达，后轮采用两个法兰轴承，增加马达的灵活性。
